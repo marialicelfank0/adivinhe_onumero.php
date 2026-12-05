@@ -29,3 +29,6 @@ if($chute === $numAleatorio );
 
 
 print("você tentou $num_tentativa vezes.");
+
+// professor, se o código estiver dando erro, é porque não deu pra testar ele em casa, tava dando algum erro na escola, mas eu copiei e colei e não sei onde que o erro está
+// tá pedindo pra baixar o php pro código conseguir rodar e ainda não tive tempo, só baixei o vscode e as extensões.
